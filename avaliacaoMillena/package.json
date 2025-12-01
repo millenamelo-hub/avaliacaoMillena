@@ -1,0 +1,14 @@
+{
+  "name": "avaliacaomillena",
+  "version": "1.0.0",
+  "description": "Tarefa (O que deve ser testado)",
+  "main": "auth.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
